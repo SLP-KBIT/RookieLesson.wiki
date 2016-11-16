@@ -1,7 +1,7 @@
 Document
 ---
 
-- [Lesson000](問題の作成方法)
+- [Lesson000 問題の作成手順](https://github.com/SLP-KBIT/RookieLesson/tree/master/lesson000)
 
 Shell
 ---
