@@ -6,7 +6,7 @@ Document
 Shell
 ---
 
-- [Lesson001 Shellの概要](https://github.com/SLP-KBIT/RookieLesson/tree/master/lesson001)
+- [Lesson001 Shell入門](https://github.com/SLP-KBIT/RookieLesson/tree/master/lesson001)
 
 Git
 ---
